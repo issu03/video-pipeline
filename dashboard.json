@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "fact",
+      "title": "The Banana Berries Shock",
+      "url": "https://youtu.be/ErzoESvNn64",
+      "video_id": "ErzoESvNn64",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-11-28T18:15:33.985780"
+    },
+    {
       "niche": "lifehack",
       "title": "The 5\u2011Second Toothpaste Hack That Saves Your Mornings",
       "url": "https://youtu.be/BAPpQI0Z9n4",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-03T17:50:35.279055"
-    },
-    {
-      "niche": "scary",
-      "title": "The Night Your Closet Ate Your Socks (And Then Laughed)",
-      "url": "https://youtu.be/pyclnzSZTzI",
-      "video_id": "pyclnzSZTzI",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-03T11:53:46.718711"
     }
   ],
   "stats": {
