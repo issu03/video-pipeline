@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "learn",
+      "title": "The Multitasking Myth That\u2019s Killing Your Day",
+      "url": "https://youtu.be/OohWJpta0bA",
+      "video_id": "OohWJpta0bA",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-11-29T13:19:36.321808"
+    },
+    {
       "niche": "fact",
       "title": "The Banana Berries Shock",
       "url": "https://youtu.be/ErzoESvNn64",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-04T12:12:25.628084"
-    },
-    {
-      "niche": "motivation",
-      "title": "From Zero to Hero: The 90\u2011Day Flip",
-      "url": "https://youtu.be/l4t10DQ_hzE",
-      "video_id": "l4t10DQ_hzE",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-03T17:50:35.279055"
     }
   ],
   "stats": {
