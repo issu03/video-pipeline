@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Night the Closet Ate My Pizza",
+      "url": "https://youtu.be/Y58rdI8_bWk",
+      "video_id": "Y58rdI8_bWk",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-01T22:35:55.873746"
+    },
+    {
       "niche": "learn",
       "title": "Your Phone Charger Is Faster Than A Tesla",
       "url": "https://youtu.be/zAn8gEnFV0s",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-06T12:07:12.207704"
-    },
-    {
-      "niche": "scary",
-      "title": "Why does your nightstand suddenly scream?",
-      "url": "https://youtu.be/kADYCnyLenQ",
-      "video_id": "kADYCnyLenQ",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-05T18:08:02.808822"
     }
   ],
   "stats": {
