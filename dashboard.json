@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "reddit",
+      "title": "Why did a Redditor get banned for calling their fridge a therapist?",
+      "url": "https://youtu.be/jncEehv807w",
+      "video_id": "jncEehv807w",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-02T07:57:20.213048"
+    },
+    {
       "niche": "scary",
       "title": "The Night the Closet Ate My Pizza",
       "url": "https://youtu.be/Y58rdI8_bWk",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-06T17:28:27.584085"
-    },
-    {
-      "niche": "scary",
-      "title": "The Closet That Ate My Socks and Then Laughed",
-      "url": "https://youtu.be/CuBzBqR7n6Q",
-      "video_id": "CuBzBqR7n6Q",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-06T12:07:12.207704"
     }
   ],
   "stats": {
