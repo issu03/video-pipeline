@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "learn",
+      "title": "Your Brain Uses More Power Than Your Smartphone",
+      "url": "https://youtu.be/R2gnj60GE_g",
+      "video_id": "R2gnj60GE_g",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-03T03:46:11.326700"
+    },
+    {
       "niche": "reddit",
       "title": "Why did a Redditor get banned for calling their fridge a therapist?",
       "url": "https://youtu.be/jncEehv807w",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-07T11:04:47.062496"
-    },
-    {
-      "niche": "learn",
-      "title": "Your Phone Dies Faster When You Keep It Fully Charged",
-      "url": "https://youtu.be/0CUmRC_xtEc",
-      "video_id": "0CUmRC_xtEc",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-06T17:28:27.584085"
     }
   ],
   "stats": {
