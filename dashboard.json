@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "conspiracy",
+      "title": "The Government\u2019s Secret \u2018Laugh Track\u2019 in Your TV Commercials",
+      "url": "https://youtu.be/f628ZhKelr8",
+      "video_id": "f628ZhKelr8",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-03T12:36:40.434144"
+    },
+    {
       "niche": "learn",
       "title": "Your Brain Uses More Power Than Your Smartphone",
       "url": "https://youtu.be/R2gnj60GE_g",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-07T16:29:14.036416"
-    },
-    {
-      "niche": "rich",
-      "title": "Everyone thinks getting rich is about hustling nonstop. They're wrong.",
-      "url": "https://youtu.be/R00cALulgUk",
-      "video_id": "R00cALulgUk",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-07T11:04:47.062496"
     }
   ],
   "stats": {
