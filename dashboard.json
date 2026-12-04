@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "fact",
+      "title": "The Goldfish IQ Shock: Why Your Fish Is Smarter Than You Think",
+      "url": "https://youtu.be/5lhRQpdXGsM",
+      "video_id": "5lhRQpdXGsM",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-04T19:04:26.768124"
+    },
+    {
       "niche": "rich",
       "title": "How $0.97 a Day Turns You Into a Millionaire (No Work Required)",
       "url": "https://youtu.be/gfZSu4Tx-CA",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-08T16:48:39.698367"
-    },
-    {
-      "niche": "rich",
-      "title": "How $0.01 a Day Can Turn Into $10,000 Without Leaving Your Couch",
-      "url": "https://youtu.be/ExbWG3RpWX4",
-      "video_id": "ExbWG3RpWX4",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-08T11:17:37.755381"
     }
   ],
   "stats": {
