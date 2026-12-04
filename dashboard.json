@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "rich",
+      "title": "How $0.97 a Day Turns You Into a Millionaire (No Work Required)",
+      "url": "https://youtu.be/gfZSu4Tx-CA",
+      "video_id": "gfZSu4Tx-CA",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-04T05:14:15.343928"
+    },
+    {
       "niche": "conspiracy",
       "title": "The Government\u2019s Secret \u2018Laugh Track\u2019 in Your TV Commercials",
       "url": "https://youtu.be/f628ZhKelr8",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-08T11:17:37.755381"
-    },
-    {
-      "niche": "rich",
-      "title": "Why $7,000 a Year Vanishes From Your Bank While You Sleep",
-      "url": "https://youtu.be/U7LzqZGov3A",
-      "video_id": "U7LzqZGov3A",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-07T16:29:14.036416"
     }
   ],
   "stats": {
