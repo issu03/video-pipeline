@@ -2,6 +2,16 @@
   "videos": [
     {
       "niche": "scary",
+      "title": "The Haunted Wi\u2011Fi Doll That Screamed My Password",
+      "url": "https://youtu.be/vEwWcuKLCpg",
+      "video_id": "vEwWcuKLCpg",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-05T18:55:37.022661"
+    },
+    {
+      "niche": "scary",
       "title": "Why does the attic whisper your secrets?",
       "url": "https://youtu.be/LfyvtQjThhs",
       "video_id": "LfyvtQjThhs",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-09T20:51:13.488379"
-    },
-    {
-      "niche": "dating",
-      "title": "The Dating Myth That\u2019s Ruining Your Love Life",
-      "url": "https://youtu.be/N_jvDYch8hk",
-      "video_id": "N_jvDYch8hk",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-09T12:54:39.600268"
     }
   ],
   "stats": {
