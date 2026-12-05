@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "Why does the attic whisper your secrets?",
+      "url": "https://youtu.be/LfyvtQjThhs",
+      "video_id": "LfyvtQjThhs",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-05T13:16:51.006837"
+    },
+    {
       "niche": "fact",
       "title": "The Goldfish IQ Shock: Why Your Fish Is Smarter Than You Think",
       "url": "https://youtu.be/5lhRQpdXGsM",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-09T12:54:39.600268"
-    },
-    {
-      "niche": "fact",
-      "title": "Why Your Grandma\u2019s Secret Recipe Is Actually a Legal Loophole",
-      "url": "https://youtu.be/sKsXvz5-wqo",
-      "video_id": "sKsXvz5-wqo",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-08T16:48:39.698367"
     }
   ],
   "stats": {
