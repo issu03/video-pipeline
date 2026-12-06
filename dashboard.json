@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "reddit",
+      "title": "Reddit Users Banned for Calling Their Partner a \u2018Plant\u2019 \u2013 The Wild Fallout",
+      "url": "https://youtu.be/Fe238_DhuYU",
+      "video_id": "Fe238_DhuYU",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-06T13:17:22.048723"
+    },
+    {
       "niche": "scary",
       "title": "The Haunted Wi\u2011Fi Doll That Screamed My Password",
       "url": "https://youtu.be/vEwWcuKLCpg",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-10T12:33:25.156059"
-    },
-    {
-      "niche": "rich",
-      "title": "The $0.01 Trick Banks Hate",
-      "url": "https://youtu.be/XVnWAMo1-Vg",
-      "video_id": "XVnWAMo1-Vg",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-09T20:51:13.488379"
     }
   ],
   "stats": {
