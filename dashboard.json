@@ -2,6 +2,16 @@
   "videos": [
     {
       "niche": "reddit",
+      "title": "Redditors Banned for Declaring Their Plant a Child\u2014The Chaos",
+      "url": "https://youtu.be/vE_tWarG7ms",
+      "video_id": "vE_tWarG7ms",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-06T18:51:10.571049"
+    },
+    {
+      "niche": "reddit",
       "title": "Reddit Users Banned for Calling Their Partner a \u2018Plant\u2019 \u2013 The Wild Fallout",
       "url": "https://youtu.be/Fe238_DhuYU",
       "video_id": "Fe238_DhuYU",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-10T17:50:47.058705"
-    },
-    {
-      "niche": "scary",
-      "title": "When My House Tried to Eat My Pizza (and Got a Side of Sarcasm)",
-      "url": "https://youtu.be/sznSFYAu7sI",
-      "video_id": "sznSFYAu7sI",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-10T12:33:25.156059"
     }
   ],
   "stats": {
