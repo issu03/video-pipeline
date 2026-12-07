@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "Why does the darkness in your closet suddenly sound like a bad stand\u2011up routine?",
+      "url": "https://youtu.be/969myh5sQco",
+      "video_id": "969myh5sQco",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-07T15:09:08.936968"
+    },
+    {
       "niche": "reddit",
       "title": "Redditors Banned for Declaring Their Plant a Child\u2014The Chaos",
       "url": "https://youtu.be/vE_tWarG7ms",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-11T11:59:01.414674"
-    },
-    {
-      "niche": "rich",
-      "title": "How a $5 App Is Quietly Robbing You of $500 a Year",
-      "url": "https://youtu.be/vShlgOe2QUg",
-      "video_id": "vShlgOe2QUg",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-10T17:50:47.058705"
     }
   ],
   "stats": {
