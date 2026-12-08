@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "Why does your nightstand suddenly whisper insults?",
+      "url": "https://youtu.be/NG9TTfF0zfs",
+      "video_id": "NG9TTfF0zfs",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-08T22:02:22.847891"
+    },
+    {
       "niche": "conspiracy",
       "title": "They Don't Want You to Know the Pizza\u2011Powered Mind Control Network",
       "url": "https://youtu.be/qaIVTg2fKus",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-12T18:12:03.340788"
-    },
-    {
-      "niche": "scary",
-      "title": "The Night My Closet Ate My Socks (and Then Laughed)",
-      "url": "https://youtu.be/3C9S6FrArbY",
-      "video_id": "3C9S6FrArbY",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-12T12:34:53.408068"
     }
   ],
   "stats": {
