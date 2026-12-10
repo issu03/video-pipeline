@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "rich",
+      "title": "How $1.23 a Day Outsmarted My Boss\u2019s Salary",
+      "url": "https://youtu.be/rK4cK5HalOI",
+      "video_id": "rK4cK5HalOI",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-10T00:57:00.358613"
+    },
+    {
       "niche": "reddit",
       "title": "Redditors Banned for Treating Their Toaster Like a Therapist",
       "url": "https://youtu.be/v3NHFt8X2g0",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-13T17:49:40.519795"
-    },
-    {
-      "niche": "reddit",
-      "title": "Redditors Banned for Declaring Their Landlord a Vampire\u2014The Chaos Explained",
-      "url": "https://youtu.be/rCxG-vYS71k",
-      "video_id": "rCxG-vYS71k",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-13T12:07:47.036563"
     }
   ],
   "stats": {
