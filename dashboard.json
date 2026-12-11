@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "lifehack",
+      "title": "The 5\u2011Second Phone\u2011Stand Hack That Saves Your Morning",
+      "url": "https://youtu.be/8cf7FSLjtWU",
+      "video_id": "8cf7FSLjtWU",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-11T20:46:58.011628"
+    },
+    {
       "niche": "scary",
       "title": "The Closet That Hired a Ghost",
       "url": "https://youtu.be/ckbf6fd2OIw",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-15T11:58:51.540828"
-    },
-    {
-      "niche": "rich",
-      "title": "You\u2019re Losing $3,000 a Year Doing This One Silly Thing",
-      "url": "https://youtu.be/BjdWbShAUnE",
-      "video_id": "BjdWbShAUnE",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-14T16:38:38.850256"
     }
   ],
   "stats": {
