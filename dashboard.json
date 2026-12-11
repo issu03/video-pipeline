@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Closet That Hired a Ghost",
+      "url": "https://youtu.be/ckbf6fd2OIw",
+      "video_id": "ckbf6fd2OIw",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-11T03:22:42.379371"
+    },
+    {
       "niche": "dating",
       "title": "The First Date Playbook No One Talks About",
       "url": "https://youtu.be/EY74cVADU4I",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-14T16:38:38.850256"
-    },
-    {
-      "niche": "rich",
-      "title": "The $0.01 Trick Banks Hate (And It\u2019s Hilariously Simple)",
-      "url": "https://youtu.be/AbScl5qDzzQ",
-      "video_id": "AbScl5qDzzQ",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-14T11:29:08.470348"
     }
   ],
   "stats": {
