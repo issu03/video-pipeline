@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Night My Lamp Turned Into a Ghostly Stand\u2011Up Comic",
+      "url": "https://youtu.be/j3C5gIIBsf0",
+      "video_id": "j3C5gIIBsf0",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-12T03:22:57.469485"
+    },
+    {
       "niche": "lifehack",
       "title": "The 5\u2011Second Phone\u2011Stand Hack That Saves Your Morning",
       "url": "https://youtu.be/8cf7FSLjtWU",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-15T17:08:02.709805"
-    },
-    {
-      "niche": "motivation",
-      "title": "From Zero to Hero: The Secret No One Talks About",
-      "url": "https://youtu.be/K_be8mfDvuA",
-      "video_id": "K_be8mfDvuA",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-15T11:58:51.540828"
     }
   ],
   "stats": {
