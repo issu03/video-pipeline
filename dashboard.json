@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "fact",
+      "title": "Why Do Bananas Count as Berries But Strawberries Don\u2019t?",
+      "url": "https://youtu.be/y5pKiXvF-yM",
+      "video_id": "y5pKiXvF-yM",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-12T19:41:11.324046"
+    },
+    {
       "niche": "scary",
       "title": "The Night My Lamp Turned Into a Ghostly Stand\u2011Up Comic",
       "url": "https://youtu.be/j3C5gIIBsf0",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-16T12:41:38.319306"
-    },
-    {
-      "niche": "motivation",
-      "title": "From $5 Pizza to Million-Dollar Mindset",
-      "url": "https://youtu.be/V8GOlFE_ZCU",
-      "video_id": "V8GOlFE_ZCU",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-15T17:08:02.709805"
     }
   ],
   "stats": {
