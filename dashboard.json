@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "rich",
+      "title": "Everyone thinks you need a massive startup to get rich. They're wrong.",
+      "url": "https://youtu.be/dB34sOJPbdg",
+      "video_id": "dB34sOJPbdg",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-13T02:04:03.802634"
+    },
+    {
       "niche": "fact",
       "title": "Why Do Bananas Count as Berries But Strawberries Don\u2019t?",
       "url": "https://youtu.be/y5pKiXvF-yM",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-16T20:24:20.231049"
-    },
-    {
-      "niche": "rich",
-      "title": "Why Saving on Coffee Is Actually Draining Your Wallet",
-      "url": "https://youtu.be/tYWh-7pwFqk",
-      "video_id": "tYWh-7pwFqk",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-16T12:41:38.319306"
     }
   ],
   "stats": {
