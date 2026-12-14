@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "reddit",
+      "title": "Redditors Banned for Claiming Their Dog Is a Serial Killer",
+      "url": "https://youtu.be/UE-ruKuWq0M",
+      "video_id": "UE-ruKuWq0M",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-14T01:51:03.656081"
+    },
+    {
       "niche": "lifehack",
       "title": "The 3\u2011Second Toothpaste Squeeze Hack You\u2019ve Been Missing",
       "url": "https://youtu.be/EzRo-_lZIGs",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-17T19:12:14.515989"
-    },
-    {
-      "niche": "rich",
-      "title": "Why Your Spare Change App Is Robbing You of $500 a Year",
-      "url": "https://youtu.be/jAIwvMxKhJA",
-      "video_id": "jAIwvMxKhJA",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-17T13:07:55.219547"
     }
   ],
   "stats": {
