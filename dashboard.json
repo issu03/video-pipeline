@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Haunted Fridge That Ate My Pizza",
+      "url": "https://youtu.be/js4fOgHr7HY",
+      "video_id": "js4fOgHr7HY",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-14T20:46:06.139621"
+    },
+    {
       "niche": "reddit",
       "title": "Redditors Banned for Claiming Their Dog Is a Serial Killer",
       "url": "https://youtu.be/UE-ruKuWq0M",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-18T13:06:14.763676"
-    },
-    {
-      "niche": "rich",
-      "title": "Everyone thinks tiny savings are useless. They're wrong.",
-      "url": "https://youtu.be/y_3NnPKQdXE",
-      "video_id": "y_3NnPKQdXE",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-17T19:12:14.515989"
     }
   ],
   "stats": {
