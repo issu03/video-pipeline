@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "learn",
+      "title": "Your Phone Is the Best Therapist You\u2019ll Ever Have",
+      "url": "https://youtu.be/xQJ_-B81s3g",
+      "video_id": "xQJ_-B81s3g",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-16T00:21:02.050109"
+    },
+    {
       "niche": "dating",
       "title": "The Dating Rule No One Wants to Admit",
       "url": "https://youtu.be/bANS-JugKg4",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-19T12:54:31.808381"
-    },
-    {
-      "niche": "reddit",
-      "title": "Redditors Banned for Treating ChatGPT Like a Therapist\u2014The Fallout",
-      "url": "https://youtu.be/D_i42NBSW2g",
-      "video_id": "D_i42NBSW2g",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-18T18:59:02.523912"
     }
   ],
   "stats": {
