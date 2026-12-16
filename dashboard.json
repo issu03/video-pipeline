@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "dating",
+      "title": "The One Dating Rule That\u2019s Actually Killing Your Love Life",
+      "url": "https://youtu.be/2XXKNOdwrl0",
+      "video_id": "2XXKNOdwrl0",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-16T04:54:26.980631"
+    },
+    {
       "niche": "learn",
       "title": "Your Phone Is the Best Therapist You\u2019ll Ever Have",
       "url": "https://youtu.be/xQJ_-B81s3g",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-19T19:10:53.733899"
-    },
-    {
-      "niche": "scary",
-      "title": "The Closet That Ate My Socks (And Laughed)",
-      "url": "https://youtu.be/tnWLrsQJMBY",
-      "video_id": "tnWLrsQJMBY",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-19T12:54:31.808381"
     }
   ],
   "stats": {
