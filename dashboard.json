@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "dating",
+      "title": "The Dating Rule That\u2019s Ruining Your Love Life (and Why It\u2019s Hilarious)",
+      "url": "https://youtu.be/rFjL1ErZjE8",
+      "video_id": "rFjL1ErZjE8",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-16T20:04:33.808126"
+    },
+    {
       "niche": "fact",
       "title": "Why You\u2019ve Lost Six Years to Lines (And It\u2019s Hilarious)",
       "url": "https://youtu.be/Gchl04DvIp0",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-20T18:38:13.169357"
-    },
-    {
-      "niche": "scary",
-      "title": "What Happens When Your Closet Starts Talking?",
-      "url": "https://youtu.be/ycvhbJ3mIos",
-      "video_id": "ycvhbJ3mIos",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-20T12:55:03.718108"
     }
   ],
   "stats": {
