@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "fact",
+      "title": "Why You\u2019ve Lost Six Years to Lines (And It\u2019s Hilarious)",
+      "url": "https://youtu.be/Gchl04DvIp0",
+      "video_id": "Gchl04DvIp0",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-16T15:26:06.067289"
+    },
+    {
       "niche": "dating",
       "title": "The One Dating Rule That\u2019s Actually Killing Your Love Life",
       "url": "https://youtu.be/2XXKNOdwrl0",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-20T12:55:03.718108"
-    },
-    {
-      "niche": "scary",
-      "title": "Why does the attic whisper your name at midnight?",
-      "url": "https://youtu.be/8dysEz7Qi0I",
-      "video_id": "8dysEz7Qi0I",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-19T19:10:53.733899"
     }
   ],
   "stats": {
