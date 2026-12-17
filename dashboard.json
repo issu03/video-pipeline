@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "dating",
+      "title": "The One Dating Lie That\u2019s Making You Single Forever",
+      "url": "https://youtu.be/lSu1GACoUsI",
+      "video_id": "lSu1GACoUsI",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-17T16:36:05.589857"
+    },
+    {
       "niche": "lifehack",
       "title": "The 3\u2011Second Wallet\u2011Stand Hack That Saves Your Desk",
       "url": "https://youtu.be/-h6AdquRca4",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-21T17:23:34.863045"
-    },
-    {
-      "niche": "learn",
-      "title": "Your Brain Deletes Memories Faster Than Your Phone Installs Updates",
-      "url": "https://youtu.be/McGlDj__bQk",
-      "video_id": "McGlDj__bQk",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-21T12:28:43.553485"
     }
   ],
   "stats": {
