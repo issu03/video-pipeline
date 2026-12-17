@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "lifehack",
+      "title": "The 3\u2011Second Wallet\u2011Stand Hack That Saves Your Desk",
+      "url": "https://youtu.be/-h6AdquRca4",
+      "video_id": "-h6AdquRca4",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-17T11:04:27.017458"
+    },
+    {
       "niche": "dating",
       "title": "The Dating Rule That\u2019s Ruining Your Love Life (and Why It\u2019s Hilarious)",
       "url": "https://youtu.be/rFjL1ErZjE8",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-21T12:28:43.553485"
-    },
-    {
-      "niche": "learn",
-      "title": "Your Phone\u2019s Brightness Is Secretly Draining Your Bank Account",
-      "url": "https://youtu.be/4V4T2Jz2eNA",
-      "video_id": "4V4T2Jz2eNA",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-20T18:38:13.169357"
     }
   ],
   "stats": {
