@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "fact",
+      "title": "Why the Eiffel Tower almost became a giant radio antenna",
+      "url": "https://youtu.be/jPNsxPZyHQs",
+      "video_id": "jPNsxPZyHQs",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-18T10:34:03.284448"
+    },
+    {
       "niche": "dating",
       "title": "The One Dating Lie That\u2019s Making You Single Forever",
       "url": "https://youtu.be/lSu1GACoUsI",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-22T17:51:59.260792"
-    },
-    {
-      "niche": "scary",
-      "title": "The Night the Bathroom Mirror Said \u2018Nice Try\u2019",
-      "url": "https://youtu.be/umOB5vTxzwg",
-      "video_id": "umOB5vTxzwg",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-21T17:23:34.863045"
     }
   ],
   "stats": {
