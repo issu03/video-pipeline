@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "Why does the attic whisper your secrets?",
+      "url": "https://youtu.be/NptLJYEVtuY",
+      "video_id": "NptLJYEVtuY",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-19T10:12:44.258074"
+    },
+    {
       "niche": "rich",
       "title": "Everyone thinks you need a million dollars to retire. They're wrong.",
       "url": "https://youtu.be/uSEwMKyGCCk",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-23T22:12:10.628692"
-    },
-    {
-      "niche": "reddit",
-      "title": "Redditors Banned for Calling Their Houseplant a Child\u2014The Fallout",
-      "url": "https://youtu.be/sfka_J7T1-o",
-      "video_id": "sfka_J7T1-o",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-23T14:25:57.903842"
     }
   ],
   "stats": {
