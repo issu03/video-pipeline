@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "learn",
+      "title": "Everyone thinks multitasking makes you a genius. They're wrong.",
+      "url": "https://youtu.be/S5t8M8Eebug",
+      "video_id": "S5t8M8Eebug",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-19T15:39:37.473115"
+    },
+    {
       "niche": "scary",
       "title": "Why does the attic whisper your secrets?",
       "url": "https://youtu.be/NptLJYEVtuY",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-24T14:52:19.215368"
-    },
-    {
-      "niche": "rich",
-      "title": "How $0.42 a Day Can Outearn Your CEO",
-      "url": "https://youtu.be/yhXmAg33q48",
-      "video_id": "yhXmAg33q48",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-23T22:12:10.628692"
     }
   ],
   "stats": {
