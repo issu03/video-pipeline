@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Closet That Won\u2019t Stop Laughing",
+      "url": "https://youtu.be/YWIVoNsOWdg",
+      "video_id": "YWIVoNsOWdg",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-20T10:07:10.106067"
+    },
+    {
       "niche": "learn",
       "title": "Everyone thinks multitasking makes you a genius. They're wrong.",
       "url": "https://youtu.be/S5t8M8Eebug",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-24T20:45:51.351489"
-    },
-    {
-      "niche": "learn",
-      "title": "Your Brain Burns More Calories Sleeping Than Binge\u2011Watching Netflix",
-      "url": "https://youtu.be/fZG4o2Z21JA",
-      "video_id": "fZG4o2Z21JA",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-24T14:52:19.215368"
     }
   ],
   "stats": {
