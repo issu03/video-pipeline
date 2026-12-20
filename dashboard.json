@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "reddit",
+      "title": "Reddit\u2019s Most Bizarre Ban: The \u2018Invisible Friend\u2019 Scandal",
+      "url": "https://youtu.be/TAu8Tk7oZoo",
+      "video_id": "TAu8Tk7oZoo",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-20T15:48:40.276168"
+    },
+    {
       "niche": "scary",
       "title": "The Closet That Won\u2019t Stop Laughing",
       "url": "https://youtu.be/YWIVoNsOWdg",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-25T14:16:52.302946"
-    },
-    {
-      "niche": "reddit",
-      "title": "Redditors Banned for Calling Their Dog a Therapist\u2014The Fallout",
-      "url": "https://youtu.be/mEhjC4VczGI",
-      "video_id": "mEhjC4VczGI",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-24T20:45:51.351489"
     }
   ],
   "stats": {
