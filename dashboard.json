@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "learn",
+      "title": "Everyone thinks charging your phone makes it last longer. They're wrong.",
+      "url": "https://youtu.be/G0NPRd5c5o0",
+      "video_id": "G0NPRd5c5o0",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-21T19:57:45.284923"
+    },
+    {
       "niche": "fact",
       "title": "Bananas Are Berries, Strawberries Aren\u2019t \u2013 Mind\u2011Blown Fruit Facts!",
       "url": "https://youtu.be/T5cNHLI1QbI",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-26T13:52:00.611979"
-    },
-    {
-      "niche": "lifehack",
-      "title": "The Sock\u2011Powered Coffee Hack That Will Blow Your Mind",
-      "url": "https://youtu.be/5BlFDpOoHa0",
-      "video_id": "5BlFDpOoHa0",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-25T20:02:11.161948"
     }
   ],
   "stats": {
