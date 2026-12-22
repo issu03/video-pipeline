@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "reddit",
+      "title": "Reddit Users Banned for Turning Tax Advice Into a Meme\u2014The Chaos",
+      "url": "https://youtu.be/OSUR1qMxkXU",
+      "video_id": "OSUR1qMxkXU",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-22T17:39:28.917929"
+    },
+    {
       "niche": "dating",
       "title": "The Dating Rule That\u2019s Killing Your Love Life (And It\u2019s Hilarious)",
       "url": "https://youtu.be/DAt2i26F7Ig",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-27T13:48:37.861846"
-    },
-    {
-      "niche": "conspiracy",
-      "title": "They Don't Want You to Know the Pizza Paradox",
-      "url": "https://youtu.be/4blc8Ik_C-Y",
-      "video_id": "4blc8Ik_C-Y",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-26T19:43:12.221111"
     }
   ],
   "stats": {
