@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "dating",
+      "title": "The Dating Rule That\u2019s Killing Your Love Life (And It\u2019s Hilarious)",
+      "url": "https://youtu.be/DAt2i26F7Ig",
+      "video_id": "DAt2i26F7Ig",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-22T11:28:54.060455"
+    },
+    {
       "niche": "learn",
       "title": "Everyone thinks charging your phone makes it last longer. They're wrong.",
       "url": "https://youtu.be/G0NPRd5c5o0",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-26T19:43:12.221111"
-    },
-    {
-      "niche": "conspiracy",
-      "title": "The Secret Sauce in Fast Food That Controls Your Thoughts",
-      "url": "https://youtu.be/sr72rcyn8Hg",
-      "video_id": "sr72rcyn8Hg",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-26T13:52:00.611979"
     }
   ],
   "stats": {
