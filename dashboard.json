@@ -2,6 +2,16 @@
   "videos": [
     {
       "niche": "fact",
+      "title": "Your Goldfish Is Smarter Than You Think",
+      "url": "https://youtu.be/E2RgqK62jQQ",
+      "video_id": "E2RgqK62jQQ",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-23T17:27:52.232890"
+    },
+    {
+      "niche": "fact",
       "title": "Your Brain Is Still Partying After You Die",
       "url": "https://youtu.be/DNPA-ett4uw",
       "video_id": "DNPA-ett4uw",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-28T13:00:17.461753"
-    },
-    {
-      "niche": "scary",
-      "title": "The Closet That Eats Socks",
-      "url": "https://youtu.be/w8ynJMF3iSQ",
-      "video_id": "w8ynJMF3iSQ",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-27T19:35:52.519212"
     }
   ],
   "stats": {
