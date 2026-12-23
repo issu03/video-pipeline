@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "fact",
+      "title": "Your Brain Is Still Partying After You Die",
+      "url": "https://youtu.be/DNPA-ett4uw",
+      "video_id": "DNPA-ett4uw",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-23T11:27:09.361244"
+    },
+    {
       "niche": "reddit",
       "title": "Reddit Users Banned for Turning Tax Advice Into a Meme\u2014The Chaos",
       "url": "https://youtu.be/OSUR1qMxkXU",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-27T19:35:52.519212"
-    },
-    {
-      "niche": "learn",
-      "title": "Your Phone Battery Lies to You",
-      "url": "https://youtu.be/_4k1P10iwy4",
-      "video_id": "_4k1P10iwy4",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-27T13:48:37.861846"
     }
   ],
   "stats": {
