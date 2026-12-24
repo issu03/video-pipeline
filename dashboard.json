@@ -2,6 +2,16 @@
   "videos": [
     {
       "niche": "scary",
+      "title": "The Haunted House That Refused to Pay Rent",
+      "url": "https://youtu.be/xgSKwn32_hs",
+      "video_id": "xgSKwn32_hs",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-24T17:18:56.401277"
+    },
+    {
+      "niche": "scary",
       "title": "Why does the nightlight whisper your name?",
       "url": "https://youtu.be/zLFGcEGrTFM",
       "video_id": "zLFGcEGrTFM",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-29T13:19:36.321808"
-    },
-    {
-      "niche": "fact",
-      "title": "The Banana Berries Shock",
-      "url": "https://youtu.be/ErzoESvNn64",
-      "video_id": "ErzoESvNn64",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-28T18:15:33.985780"
     }
   ],
   "stats": {
