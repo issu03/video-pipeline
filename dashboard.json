@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "conspiracy",
+      "title": "The Secret Sauce CEOs Use to Hack Your Brain",
+      "url": "https://youtu.be/lTB-V_iTK1I",
+      "video_id": "lTB-V_iTK1I",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-25T11:33:19.857811"
+    },
+    {
       "niche": "scary",
       "title": "The Haunted House That Refused to Pay Rent",
       "url": "https://youtu.be/xgSKwn32_hs",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-29T18:49:22.386816"
-    },
-    {
-      "niche": "learn",
-      "title": "The Multitasking Myth That\u2019s Killing Your Day",
-      "url": "https://youtu.be/OohWJpta0bA",
-      "video_id": "OohWJpta0bA",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-29T13:19:36.321808"
     }
   ],
   "stats": {
