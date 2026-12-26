@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "dating",
+      "title": "Why Ghosting Is Actually a Superpower (And Why You Should Use It)",
+      "url": "https://youtu.be/b_ZhFcGa7Aw",
+      "video_id": "b_ZhFcGa7Aw",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-26T11:01:06.258886"
+    },
+    {
       "niche": "rich",
       "title": "How $0.42 a Day Outsmarts Your 9\u2011to\u20115",
       "url": "https://youtu.be/dTPVlVLwaKM",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-11-30T23:23:58.741187"
-    },
-    {
-      "niche": "lifehack",
-      "title": "Instant Coffee Mug Latte in 5 Seconds",
-      "url": "https://youtu.be/jsCn2rV_hdg",
-      "video_id": "jsCn2rV_hdg",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-11-30T15:18:36.930309"
     }
   ],
   "stats": {
