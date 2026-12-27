@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Closet That Eats Socks (And Other Nighttime Lies)",
+      "url": "https://youtu.be/HOLapsrbIGk",
+      "video_id": "HOLapsrbIGk",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-27T11:12:15.139879"
+    },
+    {
       "niche": "conspiracy",
       "title": "The Secret Pizza Sauce That Controls Your Thoughts",
       "url": "https://youtu.be/GRcbyPTPYPI",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-02T07:57:20.213048"
-    },
-    {
-      "niche": "scary",
-      "title": "The Night the Closet Ate My Pizza",
-      "url": "https://youtu.be/Y58rdI8_bWk",
-      "video_id": "Y58rdI8_bWk",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-01T22:35:55.873746"
     }
   ],
   "stats": {
