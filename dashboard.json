@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Doll That Said My Name and Then Went Full Horror-Comedy",
+      "url": "https://youtu.be/2Quaj593uwc",
+      "video_id": "2Quaj593uwc",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-28T21:00:10.640054"
+    },
+    {
       "niche": "fact",
       "title": "Why Your Phone Is Secretly Training You to Be a Procrastinator",
       "url": "https://youtu.be/XVWl5TDqOzc",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-04T05:14:15.343928"
-    },
-    {
-      "niche": "conspiracy",
-      "title": "The Government\u2019s Secret \u2018Laugh Track\u2019 in Your TV Commercials",
-      "url": "https://youtu.be/f628ZhKelr8",
-      "video_id": "f628ZhKelr8",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-03T12:36:40.434144"
     }
   ],
   "stats": {
