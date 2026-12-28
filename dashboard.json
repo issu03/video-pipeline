@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "fact",
+      "title": "Why Your Phone Is Secretly Training You to Be a Procrastinator",
+      "url": "https://youtu.be/XVWl5TDqOzc",
+      "video_id": "XVWl5TDqOzc",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-28T13:08:31.145083"
+    },
+    {
       "niche": "rich",
       "title": "How $1.23 a Day Can Outsmart Your 9\u2011to\u20115",
       "url": "https://youtu.be/T9uQdcWvwKs",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-03T12:36:40.434144"
-    },
-    {
-      "niche": "learn",
-      "title": "Your Brain Uses More Power Than Your Smartphone",
-      "url": "https://youtu.be/R2gnj60GE_g",
-      "video_id": "R2gnj60GE_g",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-03T03:46:11.326700"
     }
   ],
   "stats": {
