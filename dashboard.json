@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "rich",
+      "title": "Why $0.88 a Day Can Crush Your 9\u2011to\u20115",
+      "url": "https://youtu.be/zgnOBqcTNfo",
+      "video_id": "zgnOBqcTNfo",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-29T12:18:45.452055"
+    },
+    {
       "niche": "scary",
       "title": "The Doll That Said My Name and Then Went Full Horror-Comedy",
       "url": "https://youtu.be/2Quaj593uwc",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-04T19:04:26.768124"
-    },
-    {
-      "niche": "rich",
-      "title": "How $0.97 a Day Turns You Into a Millionaire (No Work Required)",
-      "url": "https://youtu.be/gfZSu4Tx-CA",
-      "video_id": "gfZSu4Tx-CA",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-04T05:14:15.343928"
     }
   ],
   "stats": {
