@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Closet That Eats Socks (And Your Sanity)",
+      "url": "https://youtu.be/LY7BrNQjVtQ",
+      "video_id": "LY7BrNQjVtQ",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-30T17:41:33.147598"
+    },
+    {
       "niche": "motivation",
       "title": "From Zero to Hero in 30 Days",
       "url": "https://youtu.be/cpMR6a01zg4",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-06T13:17:22.048723"
-    },
-    {
-      "niche": "scary",
-      "title": "The Haunted Wi\u2011Fi Doll That Screamed My Password",
-      "url": "https://youtu.be/vEwWcuKLCpg",
-      "video_id": "vEwWcuKLCpg",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-05T18:55:37.022661"
     }
   ],
   "stats": {
