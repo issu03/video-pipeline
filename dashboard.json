@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "motivation",
+      "title": "From Zero to Hero in 30 Days",
+      "url": "https://youtu.be/cpMR6a01zg4",
+      "video_id": "cpMR6a01zg4",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-30T11:53:10.466322"
+    },
+    {
       "niche": "learn",
       "title": "Why Your Phone\u2019s Silent Mode Is Actually Listening to You",
       "url": "https://youtu.be/_IXnix0Dkhs",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-05T18:55:37.022661"
-    },
-    {
-      "niche": "scary",
-      "title": "Why does the attic whisper your secrets?",
-      "url": "https://youtu.be/LfyvtQjThhs",
-      "video_id": "LfyvtQjThhs",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-05T13:16:51.006837"
     }
   ],
   "stats": {
