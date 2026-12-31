@@ -2,6 +2,16 @@
   "videos": [
     {
       "niche": "scary",
+      "title": "The Nightstand That Won\u2019t Stop Laughing at You",
+      "url": "https://youtu.be/Z_Xk3R_JEqQ",
+      "video_id": "Z_Xk3R_JEqQ",
+      "hook_style": "outcome_first",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2026-12-31T12:15:28.486594"
+    },
+    {
+      "niche": "scary",
       "title": "The Closet That Eats Socks (And Your Sanity)",
       "url": "https://youtu.be/LY7BrNQjVtQ",
       "video_id": "LY7BrNQjVtQ",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-06T18:51:10.571049"
-    },
-    {
-      "niche": "reddit",
-      "title": "Reddit Users Banned for Calling Their Partner a \u2018Plant\u2019 \u2013 The Wild Fallout",
-      "url": "https://youtu.be/Fe238_DhuYU",
-      "video_id": "Fe238_DhuYU",
-      "hook_style": "contrarian",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-06T13:17:22.048723"
     }
   ],
   "stats": {
