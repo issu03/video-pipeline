@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "scary",
+      "title": "The Haunted Fridge That Eats Leftovers",
+      "url": "https://youtu.be/mKdDD5MDPrc",
+      "video_id": "mKdDD5MDPrc",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2027-01-01T18:15:31.822439"
+    },
+    {
       "niche": "fact",
       "title": "Why Are Bananas Berries and Strawberries Not?",
       "url": "https://youtu.be/MkPwSaZJ2Bk",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-08T15:36:14.250764"
-    },
-    {
-      "niche": "dating",
-      "title": "The One Dating Rule No One Wants to Admit",
-      "url": "https://youtu.be/FSN30ihbRAs",
-      "video_id": "FSN30ihbRAs",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-07T23:53:47.372395"
     }
   ],
   "stats": {
