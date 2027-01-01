@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "fact",
+      "title": "Why Are Bananas Berries and Strawberries Not?",
+      "url": "https://youtu.be/MkPwSaZJ2Bk",
+      "video_id": "MkPwSaZJ2Bk",
+      "hook_style": "question_why_how",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2027-01-01T12:36:33.961766"
+    },
+    {
       "niche": "dating",
       "title": "The Dating Myth That\u2019s Destroying Your Love Life",
       "url": "https://youtu.be/rkLJ3ooDXKE",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-07T23:53:47.372395"
-    },
-    {
-      "niche": "scary",
-      "title": "Why does the darkness in your closet suddenly sound like a bad stand\u2011up routine?",
-      "url": "https://youtu.be/969myh5sQco",
-      "video_id": "969myh5sQco",
-      "hook_style": "question_why_how",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-07T15:09:08.936968"
     }
   ],
   "stats": {
