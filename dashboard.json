@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "niche": "motivation",
+      "title": "From Zero to Hero in 90 Seconds",
+      "url": "https://youtu.be/byzblXMFU8A",
+      "video_id": "byzblXMFU8A",
+      "hook_style": "contrarian",
+      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
+      "ok": true,
+      "ts": "2027-01-02T11:26:52.800573"
+    },
+    {
       "niche": "scary",
       "title": "The Haunted Fridge That Eats Leftovers",
       "url": "https://youtu.be/mKdDD5MDPrc",
@@ -489,16 +499,6 @@
       "tiktok_url": "https://www.tiktok.com/@vaultmindss",
       "ok": true,
       "ts": "2026-12-08T22:02:22.847891"
-    },
-    {
-      "niche": "conspiracy",
-      "title": "They Don't Want You to Know the Pizza\u2011Powered Mind Control Network",
-      "url": "https://youtu.be/qaIVTg2fKus",
-      "video_id": "qaIVTg2fKus",
-      "hook_style": "outcome_first",
-      "tiktok_url": "https://www.tiktok.com/@vaultmindss",
-      "ok": true,
-      "ts": "2026-12-08T15:36:14.250764"
     }
   ],
   "stats": {
